@@ -1,27 +1,27 @@
 class Dce < Formula
   desc "Let an LLM query a customer's warehouse and find the context it needs"
   homepage "https://github.com/data-context-engine/homebrew-tap"
-  version "0.1.3"
+  version "0.2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/data-context-engine/homebrew-tap/releases/download/dce-v#{version}/dce_darwin_arm64.tar.gz"
-      sha256 "58266ca4865cfa6c886abefb45ab5622312f990c6f74152ff6093c3c57d0cf7e"
+      sha256 "11f9dbac198f9906d0cf468aeda3b8d94720ba9f91b0d63ebeffc57792d2fed8"
     end
     on_intel do
       url "https://github.com/data-context-engine/homebrew-tap/releases/download/dce-v#{version}/dce_darwin_amd64.tar.gz"
-      sha256 "32f10aae15e23d71df5fa2ee7ff1f4caf866883f466552a2b04a1a3a74abe9a7"
+      sha256 "c35ef846a8e56c8ff2260d54a11ca05104ce075b67b83ec10cfbffba80b2c4dd"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/data-context-engine/homebrew-tap/releases/download/dce-v#{version}/dce_linux_arm64.tar.gz"
-      sha256 "957510075533b6224148c1736ae9e28e7a42059db79996c1da77bb73d4c182a4"
+      sha256 "798b5f668fd152f5117c3b6ed250f7622763c30899bb92de0409872caa90d5e6"
     end
     on_intel do
       url "https://github.com/data-context-engine/homebrew-tap/releases/download/dce-v#{version}/dce_linux_amd64.tar.gz"
-      sha256 "f5edab033ae2f443fe2f7250e17dad39bb92546539897dce4b3caf80deccc8c5"
+      sha256 "28f3621070f4ce5e85966a6016554d1307ba6c98ec4a39053012fcd5c435076a"
     end
   end
 
